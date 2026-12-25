@@ -1,0 +1,14 @@
+Authentication-Results: mx.bluepeak.example; spf=pass smtp.mailfrom=bluepeak.example; dkim=pass header.d=bluepeak.example; dmarc=pass header.from=bluepeak.example
+From: "Priya Shah" <priya@bluepeak.example>
+To: sam@bluepeak.example
+Subject: Notes from Thursday's meeting
+Date: Thu, 03 Dec 2026 15:30:00 +0000
+Message-ID: <sample-3@bluepeak.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Sam,
+
+The notes are here: https://docs.bluepeak.example/meetings/december-3
+
+Priya

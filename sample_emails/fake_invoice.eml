@@ -1,0 +1,20 @@
+Received: from unknown (198.51.100.7) by mx.bluepeak.example; Wed, 02 Dec 2026 10:02:00 +0000
+From: "Accounts Team" <accounts@supplier.example>
+To: sam@bluepeak.example
+Subject: Overdue invoice
+Date: Wed, 02 Dec 2026 10:01:40 +0000
+Message-ID: <sample-2@supplier.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sample"
+
+--sample
+Content-Type: text/plain; charset="utf-8"
+
+Your overdue invoice is attached. Please pay it immediately.
+
+--sample
+Content-Type: text/html; name="invoice.pdf.html"
+Content-Disposition: attachment; filename="invoice.pdf.html"
+
+This is harmless sample text, not a real attachment.
+--sample--

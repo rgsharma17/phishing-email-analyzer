@@ -1,0 +1,17 @@
+Authentication-Results: mx.bluepeak.example; spf=softfail smtp.mailfrom=b1uepeak.example; dkim=none; dmarc=fail header.from=b1uepeak.example
+Received: from unknown (203.0.113.45) by mx.bluepeak.example; Tue, 01 Dec 2026 08:14:00 +0000
+From: "Bluepeak IT Support" <support@b1uepeak.example>
+Reply-To: helpdesk@mailbox.invalid
+To: sam@bluepeak.example
+Subject: Urgent: your mailbox will be suspended
+Date: Tue, 01 Dec 2026 08:13:52 +0000
+Message-ID: <sample-1@b1uepeak.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Your mailbox will be suspended within 24 hours.</p>
+<p>Please verify your account:</p>
+<p><a href="http://203.0.113.45/login">https://portal.bluepeak.example/login</a></p>
+<p>Bluepeak IT Support</p>
+</body></html>
