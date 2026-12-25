@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+# Real emails and reports contain personal data. Never commit them.
+*.eml
+!/sample_emails/*.eml
+/report*.md
